@@ -10,36 +10,37 @@
 }
 
 /* globale */
-*{
+* {
   box-sizing: border-box;
 }
 
-body{
+body {
   background-color: var(--bg);
   color: var(--fg);
   transition: background-color 0.3s, color 0.3s;
 }
 
-.container{
+.container {
   width: 100%;
   height: fit-content;
   padding: 16px;
   margin: 0;
+  max-width: none;
 }
 
-h2{
+h2 {
   font-size: 28px;
   font-weight: 500;
   letter-spacing: 3%;
   margin: 0 0 16px 0;
 }
 
-a{
+a {
   text-decoration: none;
   color: inherit;
 }
 
-p{
+p {
   letter-spacing: 3%;
   margin: 0;
   font-weight: 400;
@@ -53,15 +54,21 @@ form textarea:focus {
   border: 2px solid var(--fg);
 }
 
+#volto {
+    width: 285px;   
+    height: 110px;
+    display: block;     
+}
+
 /* header */
-nav{
+nav {
   background-color: var(--fg);
   border-radius: 9999px;
   padding: 4px;
   height: 100%;
 }
 
-.btn-nav{
+.btn-nav {
   font-size: 12px;
   letter-spacing: 10%;
   padding: 12px 34px;
@@ -71,19 +78,20 @@ nav{
   display: inline-block;
 }
 
-.btn-nav-active{
+.btn-nav-active {
   background-color: var(--bg);
   color: var(--fg);
 }
 
 /* body */
 /* main */
-#presUno{
+#presUno {
   margin-top: 20px;
   margin-bottom: 80px;
 }
 
-.dark-light-mode, .pulsante-input{
+.dark-light-mode,
+.pulsante-input {
   width: 40px;
   height: 40px;
   border-radius: 100%;
@@ -91,11 +99,11 @@ nav{
   background-color: var(--bg);
 }
 
-.pulsante-input{
+.pulsante-input {
   background-color: var(--fg);
 }
 
-i.bi.bi-arrow-right{
+i.bi.bi-arrow-right {
   color: var(--bg);
   font-size: 16px;
 }
@@ -105,7 +113,7 @@ i.bi.bi-arrow-right{
   color: var(--fg);
 }
 
-.p-presentazione{
+.p-presentazione {
   font-size: 28px;
   font-weight: 500;
   line-height: 100%;
@@ -113,47 +121,48 @@ i.bi.bi-arrow-right{
   border-bottom: 1px solid var(--fg);
 }
 
-#presDue>p:last-of-type{
+#presDue>p:last-of-type {
   margin-top: 16px;
 }
 
-hr{
+hr {
   margin: 0;
   color: var(--fg);
 }
 
 /* works */
-.lavori{
+.lavori {
   font-size: 12px;
   padding-bottom: 16px;
   border-bottom: 1px solid var(--fg);
 }
 
-.titoli{
+.titoli {
   gap: 8px;
 }
 
-#contLavori{
+#contLavori {
   gap: 32px;
 }
 
 /* form */
 
-#contatti{
+#contatti {
   margin-top: 64px;
 }
 
-form{
+form {
   border-top: 1px solid var(--fg);
   padding: 16px 0;
   gap: 8px;
 }
 
-form > div:first-of-type, form > div:last-of-type{
+form>div:first-of-type,
+form>div:last-of-type {
   gap: 8px;
 }
 
-input{
+input {
   width: 100%;
   border-radius: 9999px;
   border: 1px solid var(--fg);
@@ -170,7 +179,7 @@ input[type="email"] {
   width: 100%;
 }
 
-form textarea{
+form textarea {
   width: 100%;
   border-radius: 9999px;
   border: 1px solid var(--fg);
@@ -183,7 +192,7 @@ form textarea{
   padding: 8px 30px 0 30px;
 }
 
-::placeholder{
+::placeholder {
   font-size: 12px;
   letter-spacing: 10%;
   color: var(--fg);
@@ -192,39 +201,52 @@ form textarea{
 }
 
 /* footer */
-address{
+address {
   margin: 16px 0 0;
   gap: 8px;
 }
 
-footer{
+footer {
   border-top: 1px solid var(--fg);
 }
 
-footer a{
+footer a {
   color: var(--fg);
   display: inline-block;
   font-size: 14px;
   letter-spacing: 3%;
 }
 
-@media (min-width: 576px) {
-
-}
+@media (min-width: 576px) {}
 
 @media (min-width: 768px) {
+  .p-presentazione {
+    font-size: 40px;
+  }
 
+  h2 {
+    font-size: 40px;
+  }
+
+  p{
+    font-size: 18px;
+  }
 }
 
 @media (min-width: 992px) {
+  .p-presentazione {
+    font-size: 40px;
+  }
 
+  h2 {
+    font-size: 40px;
+  }
+
+  p{
+    font-size: 18px;
+  }
 }
 
-@media (min-width: 1200px) {
+@media (min-width: 1200px) {}
 
-}
-
-@media (min-width: 1400px) {
-
-}
-
+@media (min-width: 1400px) {}

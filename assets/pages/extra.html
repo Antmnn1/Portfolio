@@ -1,0 +1,18 @@
+<script>
+        function darkLightMode() {
+            const html = document.documentElement;
+            const eScuro = html.getAttribute('data-bs-theme') === 'dark';
+
+            html.setAttribute('data-bs-theme', eScuro ? 'light' : 'dark');
+
+            const icona = document.querySelector('.dark-light-mode i');
+            icona.classList.toggle('bi-moon', eScuro);
+            icona.classList.toggle('bi-sun', !eScuro);
+
+            const volto = document.getElementById('volto');
+            volto.src = eScuro
+                ? 'assets/img/volto.svg'
+                : 'assets/img/volto-dark-version.svg';
+        }
+    </script>
+<script src="../js/theme.js"></script>
